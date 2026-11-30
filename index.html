@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b18">
+  <meta name="description" content="REMNANT is a proposed BNB Chain project exploring memory-aware infrastructure for local AI. Explore the concept, technical direction, roadmap and verified launch status.">
+  <meta name="keywords" content="REMNANT, local AI, memory efficiency, BNB Chain, AI infrastructure">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="REMNANT — Rethink what local AI needs">
+  <meta property="og:description" content="A proposed BNB Chain project exploring memory-aware infrastructure for local AI.">
+  <meta property="og:site_name" content="REMNANT">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="REMNANT — Rethink what local AI needs">
+  <meta name="twitter:description" content="A proposed BNB Chain project exploring memory-aware infrastructure for local AI.">
+  <title>REMNANT — Rethink what local AI needs</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+  <div class="announcement"><span class="announcement__spark" aria-hidden="true">✳</span><span>REMNANT / EARLY CONCEPT</span><span class="announcement__divider"></span><a href="#launch">Launch details are still being verified <span aria-hidden="true">↗</span></a></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="REMNANT home"><span class="brand__symbol"><img src="remnant-mark.svg" width="34" height="34" alt=""></span><span class="brand__word">REMNANT<span>.</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
+    <nav class="site-nav" id="primary-nav" aria-label="Primary navigation">
+      <a href="#vision">Vision</a><a href="#system">The system</a><a href="#roadmap">Roadmap</a><a href="#launch">Launch status</a><a class="nav-cta" href="#launch">Check the facts <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__grid-bg" aria-hidden="true"></div><canvas class="hero__canvas" id="memory-field" aria-hidden="true"></canvas>
+      <div class="hero__glow hero__glow--one" aria-hidden="true"></div><div class="hero__glow hero__glow--two" aria-hidden="true"></div>
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <div class="hero__eyebrow"><span class="live-pulse"></span><span>LOCAL AI / MEMORY-AWARE INFRASTRUCTURE</span><span class="hero__eyebrow-index">BNB CHAIN CONCEPT&nbsp; 01—04</span></div>
+          <h1 id="hero-title">Rethink what<br>local AI <span class="hero__title-glow">needs.</span></h1>
+          <p class="hero__lede">REMNANT explores a different way to think about memory, code and storage—so local AI can be designed around what a task needs, not just what a machine can carry.</p>
+          <div class="hero__actions"><a class="button button--primary" href="#system">Explore the system <span aria-hidden="true">↘</span></a><a class="button button--ghost" href="#roadmap">See the proposed roadmap <span aria-hidden="true">↗</span></a></div>
+          <div class="hero__trust"><span class="trust-chip"><i></i> Early concept</span><span class="trust-separator">·</span><span>No verified benchmark claims</span></div>
+        </div>
+        <div class="hero-art" aria-label="Animated conceptual diagram of a local AI memory stack">
+          <div class="hero-art__halo hero-art__halo--outer"></div><div class="hero-art__halo hero-art__halo--inner"></div>
+          <svg class="hero-art__svg" viewBox="0 0 620 590" role="img" aria-labelledby="memory-art-title memory-art-desc">
+            <title id="memory-art-title">Conceptual memory-aware AI system</title><desc id="memory-art-desc">Glowing context fragments travel through a retrieval layer toward a local inference core. This is an illustration, not a benchmark.</desc>
+            <defs>
+              <linearGradient id="slabA" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a88bff" stop-opacity=".92"/><stop offset="1" stop-color="#6c4ce6" stop-opacity=".18"/></linearGradient>
+              <linearGradient id="slabB" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8a9d" stop-opacity=".84"/><stop offset="1" stop-color="#ff5474" stop-opacity=".12"/></linearGradient>
+              <linearGradient id="slabC" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#80f1ee" stop-opacity=".9"/><stop offset="1" stop-color="#4abfc9" stop-opacity=".12"/></linearGradient>
+              <radialGradient id="coreGlow"><stop stop-color="#fb8cb0" stop-opacity=".55"/><stop offset="1" stop-color="#9f6cff" stop-opacity="0"/></radialGradient>
+              <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="9" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <ellipse cx="322" cy="295" rx="235" ry="214" fill="url(#coreGlow)" opacity=".56"/>
+            <g class="art-grid-lines" fill="none" stroke="#b6acff" stroke-opacity=".16" stroke-width="1"><path d="M80 145 310 20l229 126v268L310 542 80 411z"/><path d="m121 168 189-102 189 104v219L310 492l-189-103z"/><path d="m164 192 146-79 146 80v169l-146 81-146-81z"/></g>
+            <g class="art-track-lines" fill="none" stroke="#8d7aff" stroke-opacity=".44" stroke-width="1.3"><path d="M62 224h104l43 24"/><path d="M558 316h-92l-39-23"/><path d="M309 58v87"/><path d="M308 440v88"/></g>
+            <g class="art-memory-stack">
+              <path class="stack-shadow" d="m200 280 109-61 112 62-109 62z" fill="#211c43" stroke="#8f7bff" stroke-opacity=".8"/>
+              <path class="stack-side" d="m200 280 112 63v40l-112-63z" fill="#5c459e" fill-opacity=".72" stroke="#ae9bff" stroke-opacity=".7"/>
+              <path class="stack-side" d="m312 343 109-62v40l-109 62z" fill="#31275a" stroke="#ae9bff" stroke-opacity=".7"/>
+              <path class="stack-top" d="m200 280 109-62 112 62-109 63z" fill="url(#slabA)" stroke="#d1c5ff" stroke-opacity=".9"/>
+              <path class="stack-shadow" d="m200 231 109-61 112 62-109 62z" fill="#211c43" stroke="#ff9bac" stroke-opacity=".8"/>
+              <path d="m200 231 112 63v39l-112-63z" fill="#8a425d" fill-opacity=".72" stroke="#ff9bac" stroke-opacity=".72"/>
+              <path d="m312 294 109-62v39l-109 62z" fill="#49233c" stroke="#ff9bac" stroke-opacity=".72"/>
+              <path d="m200 231 109-62 112 62-109 63z" fill="url(#slabB)" stroke="#ffc0ca" stroke-opacity=".92"/>
+              <path class="stack-shadow" d="m200 182 109-61 112 62-109 62z" fill="#152f40" stroke="#88f0ed" stroke-opacity=".8"/>
+              <path d="m200 182 112 63v39l-112-63z" fill="#2f7984" fill-opacity=".62" stroke="#9ef8ee" stroke-opacity=".7"/>
+              <path d="m312 245 109-62v39l-109 62z" fill="#20424d" stroke="#9ef8ee" stroke-opacity=".7"/>
+              <path d="m200 182 109-62 112 62-109 63z" fill="url(#slabC)" stroke="#bbfff4" stroke-opacity=".94"/>
+              <g class="memory-traces" fill="none" stroke="#fff" stroke-opacity=".66" stroke-width="1.4"><path d="m230 182 81-46 24 13"/><path d="m238 231 71-40 20 11"/><path d="m238 280 65-37 20 11"/></g>
+              <g class="art-nodes" filter="url(#softGlow)"><circle cx="287" cy="154" r="4" fill="#8ff3ed"/><circle cx="352" cy="197" r="3.4" fill="#ff98b0"/><circle cx="333" cy="269" r="3" fill="#c0a6ff"/><circle cx="252" cy="300" r="2.5" fill="#fff"/></g>
+            </g>
+            <g class="art-packets" filter="url(#softGlow)"><circle class="packet packet--one" cx="105" cy="222" r="4" fill="#84f0ec"/><circle class="packet packet--two" cx="512" cy="319" r="3.5" fill="#ff8aa4"/><circle class="packet packet--three" cx="310" cy="75" r="3" fill="#c5a6ff"/><circle class="packet packet--four" cx="307" cy="509" r="3.4" fill="#92f3ef"/></g>
+            <g class="art-labels" font-family="monospace" font-size="9" letter-spacing="1.6" fill="#d9d7ff"><text x="34" y="211">RETRIEVAL</text><text x="470" y="302">LOCAL CORE</text><text x="276" y="44">CONTEXT</text><text x="268" y="559">STORAGE</text></g>
+            <g class="art-sparkles" fill="#fff"><circle cx="173" cy="115" r="1.5"/><circle cx="470" cy="162" r="1.6"/><circle cx="146" cy="398" r="1.3"/><circle cx="432" cy="435" r="1.5"/><circle cx="86" cy="313" r="1.2"/><circle cx="536" cy="237" r="1.2"/></g>
+          </svg>
+          <div class="art-badge art-badge--top"><span class="art-badge__dot"></span><span>MEMORY-AWARE SYSTEM</span></div>
+          <div class="art-badge art-badge--bottom"><span>WORKING CONTEXT</span><span class="art-badge__dash"></span><span>ILLUSTRATIVE ONLY</span></div>
+          <div class="hero-art__caption">A proposed architecture<br><b>Not a measured result.</b></div>
+        </div>
+      </div>
+      <div class="hero__bottom"><span>01 / A DIFFERENT DESIGN QUESTION</span><span class="hero__bottom-line"></span><a href="#vision">Scroll to explore <span aria-hidden="true">↓</span></a></div>
+      <div class="hero__corner" aria-hidden="true">R / 001</div>
+    </section>
+
+    <div class="ticker" aria-label="REMNANT areas of exploration"><div class="ticker__track"><span>MEMORY-AWARE DESIGN</span><i>✳</i><span>LOCAL INFERENCE</span><i>✳</i><span>CONTEXT RETRIEVAL</span><i>✳</i><span>STORAGE STRATEGY</span><i>✳</i><span>MEASURE BEFORE CLAIMING</span><i>✳</i><span>MEMORY-AWARE DESIGN</span><i>✳</i><span>LOCAL INFERENCE</span><i>✳</i><span>CONTEXT RETRIEVAL</span><i>✳</i><span>STORAGE STRATEGY</span><i>✳</i></div></div>
+
+    <section class="vision section" id="vision" aria-labelledby="vision-title">
+      <div class="section-top" data-reveal><span class="section-index">01</span><span class="section-kicker">THE VISION</span><span class="section-top__rule"></span><span class="section-top__side">A TECHNICAL THESIS</span></div>
+      <div class="vision__grid">
+        <div class="vision__headline" data-reveal><p class="micro-label"><span class="micro-label__slash">//</span> AN OPEN QUESTION</p><h2 id="vision-title">What if local AI only carried <span class="gradient-type">what it needs?</span></h2><div class="headline-orbit" aria-hidden="true"><span></span><span></span><span></span></div></div>
+        <div class="vision__body" data-reveal><p class="vision__lead">The promise of local AI is compelling: run closer to your data, with more control over where your work happens.</p><p>But capable models can ask a lot of the device beneath them. REMNANT is a proposal to investigate the other side of that equation: how code paths, stored context and infrastructure might be designed to use working memory more deliberately.</p><p>This is a <b>research direction—not a finished product claim.</b> The challenge is to build something measurable, disclose the setup and let evidence speak before making efficiency promises.</p><a class="arrow-link" href="#system">See the proposed system <span>↘</span></a></div>
+      </div>
+      <div class="thesis-cards" data-reveal>
+        <article class="thesis-card thesis-card--violet"><span class="thesis-card__number">01</span><span class="thesis-card__icon">↳</span><h3>Think in working sets</h3><p>Separate what a task needs now from what may be stored for later retrieval.</p><span class="thesis-card__footer">A DESIGN QUESTION <i>↗</i></span></article>
+        <article class="thesis-card thesis-card--rose"><span class="thesis-card__number">02</span><span class="thesis-card__icon">⌘</span><h3>Profile the whole path</h3><p>Look beyond model size. Code, allocations, context and orchestration all belong in the conversation.</p><span class="thesis-card__footer">A DESIGN QUESTION <i>↗</i></span></article>
+        <article class="thesis-card thesis-card--cyan"><span class="thesis-card__number">03</span><span class="thesis-card__icon">⊙</span><h3>Publish the evidence</h3><p>Show the hardware, workload, baseline and method behind any future result.</p><span class="thesis-card__footer">A DESIGN QUESTION <i>↗</i></span></article>
+      </div>
+      <p class="section-footnote"><span>!</span> The cards describe areas to explore. They are not a statement that these features are already implemented.</p>
+    </section>
+
+    <section class="system section section--dark" id="system" aria-labelledby="system-title">
+      <div class="section-top section-top--dark" data-reveal><span class="section-index">02</span><span class="section-kicker">THE SYSTEM</span><span class="section-top__rule"></span><span class="section-top__side">PROPOSED TECHNICAL AREAS</span></div>
+      <div class="system__heading" data-reveal><div><p class="micro-label micro-label--light"><span class="micro-label__slash">//</span> A STACK-LEVEL IDEA</p><h2 id="system-title">Memory is a <span class="gradient-type">systems</span> problem.</h2></div><p>Move through the proposed flow. Each layer is a question to test—not a shipped capability or performance promise.</p></div>
+      <div class="system-flow" data-reveal>
+        <div class="flow-track" aria-hidden="true"><span class="flow-track__active" id="workflow-fill"></span></div>
+        <div class="flow-steps" role="tablist" aria-label="Proposed memory-aware workflow">
+          <button class="flow-step is-active" role="tab" id="step-tab-0" aria-controls="step-panel" aria-selected="true" data-step="0"><span class="flow-step__top"><span>01</span><span class="flow-step__orb flow-step__orb--one">↗</span></span><strong>Inspect</strong><small>Understand the task</small></button>
+          <button class="flow-step" role="tab" id="step-tab-1" aria-controls="step-panel" aria-selected="false" data-step="1" tabindex="-1"><span class="flow-step__top"><span>02</span><span class="flow-step__orb flow-step__orb--two">⌁</span></span><strong>Retrieve</strong><small>Find relevant context</small></button>
+          <button class="flow-step" role="tab" id="step-tab-2" aria-controls="step-panel" aria-selected="false" data-step="2" tabindex="-1"><span class="flow-step__top"><span>03</span><span class="flow-step__orb flow-step__orb--three">⇣</span></span><strong>Stage</strong><small>Load with intent</small></button>
+          <button class="flow-step" role="tab" id="step-tab-3" aria-controls="step-panel" aria-selected="false" data-step="3" tabindex="-1"><span class="flow-step__top"><span>04</span><span class="flow-step__orb flow-step__orb--four">◉</span></span><strong>Evaluate</strong><small>Measure the trade-offs</small></button>
+        </div>
+        <div class="flow-panel" id="step-panel" role="tabpanel" aria-labelledby="step-tab-0" aria-live="polite"><div class="flow-panel__index"><span id="workflow-count">01</span><span>/ 04</span></div><div class="flow-panel__copy"><span class="flow-panel__eyebrow">THE WORKING SET</span><h3 id="workflow-title">Start by asking what the task needs.</h3><p id="workflow-description">Map the request, its relevant model components and useful context. Before optimizing memory, make the workload visible and repeatable.</p></div><div class="flow-panel__graphic" aria-hidden="true"><div class="flow-panel__nodes"><i></i><i></i><i></i><i></i><i></i><i></i><span></span></div><span>INPUT SIGNAL</span></div></div>
+        <div class="system-disclaimer"><span class="system-disclaimer__symbol">✳</span><span>Illustrative flow only</span><span class="system-disclaimer__divider">/</span><span>No published benchmark or implementation claim</span></div>
+      </div>
+
+      <div class="architecture" data-reveal>
+        <div class="architecture__intro"><span class="micro-label micro-label--light"><span class="micro-label__slash">//</span> THE PROPOSED ARCHITECTURE</span><p>Four connected areas to explore. <b>All are planned concepts.</b></p></div>
+        <div class="architecture__grid">
+          <article class="architecture-card architecture-card--code"><div class="architecture-card__head"><span>01 / CODE PATH</span><span class="architecture-card__glyph">⌘</span></div><div class="code-window" aria-hidden="true"><div class="code-window__dots"><i></i><i></i><i></i><span>task.flow</span></div><div class="code-line"><b>01</b><i class="code-purple">inspect</i><span>(request)</span></div><div class="code-line"><b>02</b><i class="code-cyan">select</i><span> context</span></div><div class="code-line"><b>03</b><i class="code-rose">stage</i><span> model</span></div><div class="code-cursor"></div></div><h3>Trim the unnecessary work.</h3><p>Investigate duplicated processing, allocations and orchestration overhead along the path from prompt to response.</p><span class="architecture-card__tag">PROPOSED AREA</span></article>
+          <article class="architecture-card architecture-card--storage"><div class="architecture-card__head"><span>02 / STORAGE MAP</span><span class="architecture-card__glyph">◈</span></div><div class="storage-visual" aria-hidden="true"><div class="storage-visual__ring storage-visual__ring--one"></div><div class="storage-visual__ring storage-visual__ring--two"></div><i class="storage-node storage-node--a"></i><i class="storage-node storage-node--b"></i><i class="storage-node storage-node--c"></i><i class="storage-node storage-node--d"></i><span class="storage-visual__core">R</span><span class="storage-visual__label">CONTEXT MAP</span></div><h3>Give stored context a route back.</h3><p>Explore how durable information could be organized and retrieved when it is relevant, rather than treated as always active.</p><span class="architecture-card__tag">PROPOSED AREA</span></article>
+          <article class="architecture-card architecture-card--runtime"><div class="architecture-card__head"><span>03 / RUNTIME LOGIC</span><span class="architecture-card__glyph">⤢</span></div><div class="runtime-visual" aria-hidden="true"><div class="runtime-visual__column"><i></i><i></i><i></i><i></i></div><span class="runtime-visual__arrow">→</span><div class="runtime-visual__column runtime-visual__column--active"><i></i><i></i><i></i><i></i></div><span class="runtime-visual__arrow">→</span><div class="runtime-visual__column runtime-visual__column--idle"><i></i><i></i><i></i><i></i></div><div class="runtime-visual__labels"><span>AVAILABLE</span><span>IN SCOPE</span><span>ON HOLD</span></div></div><h3>Consider what is active, and when.</h3><p>Study selective loading and staged access while tracking the trade-offs between memory, latency and output quality.</p><span class="architecture-card__tag">PROPOSED AREA</span></article>
+        </div>
+      </div>
+
+      <div class="compare-card" data-reveal><div class="compare-card__copy"><span class="micro-label micro-label--light"><span class="micro-label__slash">//</span> A CONCEPTUAL CONTRAST</span><h3>From <span>“everything, always”</span> to <span class="gradient-type">“what this task needs.”</span></h3><p>This sketch is a design metaphor, not a measurement of REMNANT or an existing implementation.</p></div><div class="compare-visual" aria-label="Illustrative comparison of context kept always active versus selected for a task"><div class="compare-state compare-state--all"><span class="compare-state__label">ALL CONTEXT / HYPOTHETICAL</span><div class="context-blocks context-blocks--many"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="compare-state__note">Many items shown active</span></div><span class="compare-arrow" aria-hidden="true">→</span><div class="compare-state compare-state--select"><span class="compare-state__label">TASK CONTEXT / HYPOTHETICAL</span><div class="context-blocks context-blocks--few"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="compare-state__note">A selected context set</span></div></div></div>
+    </section>
+
+    <section class="roadmap section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="section-top" data-reveal><span class="section-index">03</span><span class="section-kicker">THE ROADMAP</span><span class="section-top__rule"></span><span class="section-top__side">PROPOSED / NO DATES PROMISED</span></div>
+      <div class="roadmap__heading" data-reveal><div><p class="micro-label"><span class="micro-label__slash">//</span> A PLAN WITH EVIDENCE GATES</p><h2 id="roadmap-title">First make it real.<br><span class="gradient-type">Then make it provable.</span></h2></div><p>Milestones are proposed, not completed achievements or schedule commitments. Each stage should earn the next one.</p></div>
+      <div class="roadmap-timeline">
+        <article class="roadmap-phase" data-reveal><span class="roadmap-phase__marker"><i></i></span><div class="roadmap-phase__meta"><span>PHASE 01</span><span class="phase-status"><i></i> PLANNED</span></div><div class="roadmap-phase__content"><h3>Frame the question</h3><p>Choose representative local workloads, define a baseline and publish what success would mean before optimizing anything.</p><div class="roadmap-phase__chips"><span>Workload definition</span><span>Baseline protocol</span><span>Open questions</span></div></div><span class="roadmap-phase__arrow">01</span></article>
+        <article class="roadmap-phase" data-reveal><span class="roadmap-phase__marker"><i></i></span><div class="roadmap-phase__meta"><span>PHASE 02</span><span class="phase-status"><i></i> PLANNED</span></div><div class="roadmap-phase__content"><h3>Prototype &amp; observe</h3><p>Build a small experiment, log the hardware and instrument memory behavior across the complete inference path.</p><div class="roadmap-phase__chips"><span>Prototype</span><span>Instrumentation</span><span>Reproducible runs</span></div></div><span class="roadmap-phase__arrow">02</span></article>
+        <article class="roadmap-phase" data-reveal><span class="roadmap-phase__marker"><i></i></span><div class="roadmap-phase__meta"><span>PHASE 03</span><span class="phase-status"><i></i> PLANNED</span></div><div class="roadmap-phase__content"><h3>Share the evidence</h3><p>Publish methods and results for review. Revise, qualify or withdraw conclusions that the data does not support.</p><div class="roadmap-phase__chips"><span>Methods note</span><span>Trade-offs</span><span>Independent review</span></div></div><span class="roadmap-phase__arrow">03</span></article>
+        <article class="roadmap-phase roadmap-phase--gate" data-reveal><span class="roadmap-phase__marker"><i></i></span><div class="roadmap-phase__meta"><span>PHASE 04 / LAUNCH GATE</span><span class="phase-status"><i></i> PLANNED</span></div><div class="roadmap-phase__content"><h3>Verify before any token launch</h3><p>Publish final chain details, token documentation, security review and a verifiable contract address before saying a token is live.</p><div class="roadmap-phase__chips"><span>Chain configuration</span><span>Token docs</span><span>Verified address</span></div></div><span class="roadmap-phase__arrow">04</span></article>
+      </div>
+      <div class="roadmap-note"><span>ROADMAP STATUS</span><span class="roadmap-note__line"></span><b>Proposed sequence · No launch date announced</b></div>
+    </section>
+
+    <section class="launch section section--launch" id="launch" aria-labelledby="launch-title">
+      <div class="section-top section-top--dark" data-reveal><span class="section-index">04</span><span class="section-kicker">LAUNCH STATUS</span><span class="section-top__rule"></span><span class="section-top__side">VERIFY BEFORE YOU ACT</span></div>
+      <div class="launch__heading" data-reveal><div><p class="micro-label micro-label--light"><span class="micro-label__slash">//</span> A TRANSPARENT CHECKPOINT</p><h2 id="launch-title">No mystery links.<br><span class="gradient-type">No fake green lights.</span></h2></div><p>We will show official launch details here only after they can be independently verified. There is no wallet connection or purchase flow on this concept site.</p></div>
+      <div class="launch-console" data-reveal><div class="launch-console__top"><span><i class="console-pulse"></i> REMNANT / PUBLIC STATUS BOARD</span><span>LAST VERIFIED: NOT SET</span></div>
+        <div class="launch-status-row"><div class="launch-status-row__icon launch-status-row__icon--network">⌁</div><div class="launch-status-row__label"><b>Network</b><small>Intended deployment</small></div><div class="launch-status-row__value">BNB Chain <span>INTENDED</span></div><div class="launch-status-row__status status-concept"><i></i> CONCEPT</div></div>
+        <div class="launch-status-row"><div class="launch-status-row__icon launch-status-row__icon--token">◈</div><div class="launch-status-row__label"><b>Tokenomics</b><small>Supply, allocation, utility</small></div><div class="launch-status-row__value launch-status-row__value--pending">Not published</div><div class="launch-status-row__status"><i></i> PENDING</div></div>
+        <div class="launch-status-row"><div class="launch-status-row__icon launch-status-row__icon--address">⌗</div><div class="launch-status-row__label"><b>Contract address</b><small>Official explorer record</small></div><div class="launch-status-row__value launch-status-row__value--pending">No verified address</div><div class="launch-status-row__status"><i></i> UNAVAILABLE</div></div>
+        <div class="launch-status-row"><div class="launch-status-row__icon launch-status-row__icon--audit">⛨</div><div class="launch-status-row__label"><b>Security review</b><small>Independent assessment</small></div><div class="launch-status-row__value launch-status-row__value--pending">No audit published</div><div class="launch-status-row__status"><i></i> PENDING</div></div>
+        <div class="launch-status-row"><div class="launch-status-row__icon launch-status-row__icon--date">◷</div><div class="launch-status-row__label"><b>Launch date</b><small>Official announcement</small></div><div class="launch-status-row__value launch-status-row__value--pending">Not announced</div><div class="launch-status-row__status"><i></i> PENDING</div></div>
+        <div class="launch-console__bottom"><span><i></i> STATUS PANEL IS A PLACEHOLDER UNTIL VERIFIED SOURCES ARE PUBLISHED</span><a href="#faq">Read the FAQ <span>↗</span></a></div>
+      </div>
+      <p class="launch-warning"><span class="launch-warning__icon">!</span><span><b>Important:</b> The REMNANT name and intended BNB Chain deployment do not mean a token exists. Verify any future address against official, independent records. No information on this page is investment advice or a promise of value.</span></p>
+    </section>
+
+    <section class="faq section" id="faq" aria-labelledby="faq-title">
+      <div class="section-top" data-reveal><span class="section-index">05</span><span class="section-kicker">THE FAQ</span><span class="section-top__rule"></span><span class="section-top__side">STRAIGHT ANSWERS</span></div>
+      <div class="faq__layout"><div class="faq__intro" data-reveal><p class="micro-label"><span class="micro-label__slash">//</span> BEFORE YOU CONNECT</p><h2 id="faq-title">Curiosity is good.<br><span class="gradient-type">Caution is, too.</span></h2><p>Here is what is known—and what is still an open question.</p><span class="faq__stamp">NO WALLET CONNECT<br>NO BUY BUTTON</span></div>
+        <div class="faq-list" data-reveal>
+          <details><summary><span>Is there a REMNANT token live on BNB Chain?</span><i></i></summary><p>This site describes an early project concept. It does not contain a verified contract address, and an intended network is not proof of deployment. Check the status board for independently verifiable updates.</p></details>
+          <details><summary><span>How much RAM does the proposed system save?</span><i></i></summary><p>No verified benchmark has been provided. The concept does not claim a percentage, speedup or finished implementation. Future results should name the model, hardware, workload, baseline and method.</p></details>
+          <details><summary><span>What is the token utility and supply?</span><i></i></summary><p>Token utility, supply and allocation have not been published. This website makes no promise about rewards, price, exchange listing or financial return.</p></details>
+          <details><summary><span>Has the smart contract been audited?</span><i></i></summary><p>No audit report or verified contract is listed here. Treat both as unavailable until the report and on-chain record can be independently checked.</p></details>
+          <details><summary><span>When will the token launch?</span><i></i></summary><p>No launch date has been announced. The roadmap is a proposed sequence of work, not a schedule or guarantee.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing" aria-label="REMNANT project principle"><div class="closing__orbit" aria-hidden="true"></div><span class="closing__eyebrow">THE QUESTION THAT STARTED IT</span><p>Can software carry <span class="gradient-type">less</span><br>and still do <span class="closing__italic">more?</span></p><span class="closing__disclaimer">We think it's worth finding out. First, with evidence.</span><a href="#top" class="closing__top">BACK TO TOP ↑</a></section>
+  </main>
+
+  <footer class="site-footer"><div class="footer__main"><a class="brand brand--footer" href="#top"><span class="brand__symbol"><img src="remnant-mark.svg" width="30" height="30" alt=""></span><span class="brand__word">REMNANT<span>.</span></span></a><p>An early concept for informational purposes. Not an offer to buy or sell tokens, financial advice, or a verified technical claim.</p><a class="footer__status" href="#launch"><i></i> LAUNCH STATUS: NOT VERIFIED <span>↗</span></a></div><div class="footer__bottom"><span>© <span id="current-year">2026</span> REMNANT CONCEPT</span><span>BNB CHAIN / INTENDED</span><a href="#launch">Check before you act ↑</a><span>BUILT AROUND QUESTIONS, NOT PROMISES.</span></div></footer>
+</body>
+</html>
